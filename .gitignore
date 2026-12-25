@@ -29,3 +29,6 @@ npm-debug.log*
 
 # TypeScript incremental build info
 *.tsbuildinfo
+
+# Backlog.md browser build output
+/public/backlog/
